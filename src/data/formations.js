@@ -1,0 +1,58 @@
+export const FORMATIONS = {
+  "4-3-3": [
+    { id: "gk", label: "GK", x: 50, y: 93, gk: true },
+    { id: "lb", label: "LB", x: 18, y: 76 },
+    { id: "cb1", label: "CB", x: 38, y: 80 },
+    { id: "cb2", label: "CB", x: 62, y: 80 },
+    { id: "rb", label: "RB", x: 82, y: 76 },
+    { id: "cdm", label: "CDM", x: 50, y: 60 },
+    { id: "cm1", label: "CM", x: 30, y: 48 },
+    { id: "cm2", label: "CM", x: 70, y: 48 },
+    { id: "lw", label: "LW", x: 18, y: 24 },
+    { id: "st", label: "ST", x: 50, y: 14 },
+    { id: "rw", label: "RW", x: 82, y: 24 },
+  ],
+  "4-4-2": [
+    { id: "gk", label: "GK", x: 50, y: 93, gk: true },
+    { id: "lb", label: "LB", x: 18, y: 76 },
+    { id: "cb1", label: "CB", x: 38, y: 80 },
+    { id: "cb2", label: "CB", x: 62, y: 80 },
+    { id: "rb", label: "RB", x: 82, y: 76 },
+    { id: "lm", label: "LM", x: 15, y: 50 },
+    { id: "cm1", label: "CM", x: 38, y: 53 },
+    { id: "cm2", label: "CM", x: 62, y: 53 },
+    { id: "rm", label: "RM", x: 85, y: 50 },
+    { id: "st1", label: "ST", x: 40, y: 18 },
+    { id: "st2", label: "ST", x: 60, y: 18 },
+  ],
+  "4-2-3-1": [
+    { id: "gk", label: "GK", x: 50, y: 93, gk: true },
+    { id: "lb", label: "LB", x: 18, y: 76 },
+    { id: "cb1", label: "CB", x: 38, y: 80 },
+    { id: "cb2", label: "CB", x: 62, y: 80 },
+    { id: "rb", label: "RB", x: 82, y: 76 },
+    { id: "cdm1", label: "CDM", x: 38, y: 60 },
+    { id: "cdm2", label: "CDM", x: 62, y: 60 },
+    { id: "lw", label: "LW", x: 15, y: 36 },
+    { id: "cam", label: "CAM", x: 50, y: 32 },
+    { id: "rw", label: "RW", x: 85, y: 36 },
+    { id: "st", label: "ST", x: 50, y: 14 },
+  ],
+  "3-5-2": [
+    { id: "gk", label: "GK", x: 50, y: 93, gk: true },
+    { id: "cb1", label: "CB", x: 30, y: 78 },
+    { id: "cb2", label: "CB", x: 50, y: 82 },
+    { id: "cb3", label: "CB", x: 70, y: 78 },
+    { id: "lwb", label: "LWB", x: 10, y: 55 },
+    { id: "cm1", label: "CM", x: 35, y: 55 },
+    { id: "cm2", label: "CM", x: 50, y: 48 },
+    { id: "cm3", label: "CM", x: 65, y: 55 },
+    { id: "rwb", label: "RWB", x: 90, y: 55 },
+    { id: "st1", label: "ST", x: 40, y: 18 },
+    { id: "st2", label: "ST", x: 60, y: 18 },
+  ],
+};
+
+export function clonePlayers(list) {
+  return list.map((p) => ({ ...p }));
+}
