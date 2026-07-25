@@ -57,7 +57,7 @@ The app is a static single-page build served behind a lightweight web server, so
 ### Pull and run the published image
 
 ```bash
-docker pull <your-dockerhub-username>/grassroots-playbook:latest
+docker pull blaze17/grassroots-playbook:latest
 docker run -p 8080:80 <your-dockerhub-username>/grassroots-playbook:latest
 ```
 
@@ -73,9 +73,9 @@ docker run -p 8080:80 grassroots-playbook
 ### Publish your own image
 
 ```bash
-docker tag grassroots-playbook <your-dockerhub-username>/grassroots-playbook:latest
+docker tag grassroots-playbook blaze17/grassroots-playbook:latest
 docker login
-docker push <your-dockerhub-username>/grassroots-playbook:latest
+docker push blaze17/grassroots-playbook:latest
 ```
 
 ## 📌 Known limitations (MVP scope)
